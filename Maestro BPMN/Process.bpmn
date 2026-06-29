@@ -1,0 +1,228 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<bpmn:definitions xmlns:bpmn="http://www.omg.org/spec/BPMN/20100524/MODEL" xmlns:uipath="http://uipath.org/schema/bpmn" xmlns:bpmndi="http://www.omg.org/spec/BPMN/20100524/DI" xmlns:dc="http://www.omg.org/spec/DD/20100524/DC" xmlns:di="http://www.omg.org/spec/DD/20100524/DI" exporter="UiPath Studio Web (https://uipath.com)" exporterVersion="b52d90e7">
+  <bpmn:process id="Process_1" name="Process">
+    <bpmn:extensionElements>
+      <uipath:variables version="v1">
+        <uipath:inputOutput id="error" name="Error" type="jsonSchema" elementId="Activity_TYB46Q"><![CDATA[{"type":"object","properties":{"code":{"type":"string"},"message":{"type":"string"},"detail":{"type":"string"},"category":{"type":"string"},"status":{"type":"number"},"element":{"type":"string"}}}]]></uipath:inputOutput>
+        <uipath:inputOutput id="marketResearchJson" name="marketResearchJson" type="string" elementId="Activity_TYB46Q" />
+        <uipath:inputOutput id="businessName" name="BusinessName" type="string" elementId="Activity_TYB46Q" custom="true" />
+        <uipath:inputOutput id="industry" name="Industry" type="string" elementId="Activity_TYB46Q" custom="true" />
+        <uipath:inputOutput id="location" name="Location" type="string" elementId="Activity_TYB46Q" custom="true" />
+        <uipath:inputOutput id="businessGoal" name="BusinessGoal" type="string" elementId="Activity_TYB46Q" custom="true" />
+        <uipath:inputOutput id="error2" name="Error" type="jsonSchema" elementId="Activity_32BUCU"><![CDATA[{"type":"object","properties":{"code":{"type":"string"},"message":{"type":"string"},"detail":{"type":"string"},"category":{"type":"string"},"status":{"type":"number"},"element":{"type":"string"}}}]]></uipath:inputOutput>
+        <uipath:inputOutput id="competitorAnalysisJson" name="competitorAnalysisJson" type="string" elementId="Activity_32BUCU" />
+        <uipath:inputOutput id="error4" name="Error" type="jsonSchema" elementId="Activity_nuEv8h"><![CDATA[{"type":"object","properties":{"code":{"type":"string"},"message":{"type":"string"},"detail":{"type":"string"},"category":{"type":"string"},"status":{"type":"number"},"element":{"type":"string"}}}]]></uipath:inputOutput>
+        <uipath:inputOutput id="salesStrategyJson" name="salesStrategyJson" type="string" elementId="Activity_nuEv8h" />
+        <uipath:inputOutput id="error5" name="Error" type="jsonSchema" elementId="Activity_4JO4xQ"><![CDATA[{"type":"object","properties":{"code":{"type":"string"},"message":{"type":"string"},"detail":{"type":"string"},"category":{"type":"string"},"status":{"type":"number"},"element":{"type":"string"}}}]]></uipath:inputOutput>
+        <uipath:inputOutput id="content" name="content" type="string" elementId="Activity_4JO4xQ" />
+        <uipath:inputOutput id="error3" name="Error" type="jsonSchema" elementId="Activity_yKywIL"><![CDATA[{"type":"object","properties":{"code":{"type":"string"},"message":{"type":"string"},"detail":{"type":"string"},"category":{"type":"string"},"status":{"type":"number"},"element":{"type":"string"}}}]]></uipath:inputOutput>
+        <uipath:inputOutput id="leadQualificationJson" name="leadQualificationJson" type="string" elementId="Activity_yKywIL" />
+      </uipath:variables>
+      <uipath:bindings version="v1">
+        <uipath:binding id="blgvjEWNV" name="folderPath" type="string" default="Shared/Market Research Agent" resource="process" resourceKey="Shared/Market Research Agent.Agent" propertyAttribute="folderPath" />
+        <uipath:binding id="b3n0BrLkz" name="name" type="string" default="Agent" resource="process" resourceKey="Shared/Market Research Agent.Agent" propertyAttribute="name" />
+        <uipath:binding id="bRVzYf7tu" name="folderPath" type="string" default="Shared/Competitor Analysis Agent" resource="process" resourceKey="Shared/Competitor Analysis Agent.Agent" propertyAttribute="folderPath" />
+        <uipath:binding id="bAaMllwdV" name="name" type="string" default="Agent" resource="process" resourceKey="Shared/Competitor Analysis Agent.Agent" propertyAttribute="name" />
+        <uipath:binding id="bz6xcCtcp" name="folderPath" type="string" resource="process" resourceSubType="Agent" resourceKey="Agent_1" propertyAttribute="folderPath" />
+        <uipath:binding id="bBj3VaT4w" name="name" type="string" default="Agent_1" resource="process" resourceSubType="Agent" resourceKey="Agent_1" propertyAttribute="name" />
+        <uipath:binding id="bCkvWwU7W" name="folderPath" type="string" default="Shared/Lead Qualification Agent" resource="process" resourceKey="Shared/Lead Qualification Agent.Agent" propertyAttribute="folderPath" />
+        <uipath:binding id="bGGHG1xZt" name="name" type="string" default="Agent" resource="process" resourceKey="Shared/Lead Qualification Agent.Agent" propertyAttribute="name" />
+        <uipath:binding id="bqotloYV6" name="folderPath" type="string" resource="process" resourceSubType="Agent" resourceKey="Agent_2" propertyAttribute="folderPath" />
+        <uipath:binding id="bD0f4dm7F" name="name" type="string" default="Agent_2" resource="process" resourceSubType="Agent" resourceKey="Agent_2" propertyAttribute="name" />
+        <uipath:binding id="bmaX2TEda" name="folderPath" type="string" default="Shared/Sales Strategy Agent" resource="process" resourceKey="Shared/Sales Strategy Agent.Agent" propertyAttribute="folderPath" />
+        <uipath:binding id="bWDkoVAxa" name="name" type="string" default="Agent" resource="process" resourceKey="Shared/Sales Strategy Agent.Agent" propertyAttribute="name" />
+        <uipath:binding id="bmDksZbeN" name="folderPath" type="string" resource="process" resourceSubType="Agent" resourceKey="Agent_3" propertyAttribute="folderPath" />
+        <uipath:binding id="bwILkgkMZ" name="name" type="string" default="Agent_3" resource="process" resourceSubType="Agent" resourceKey="Agent_3" propertyAttribute="name" />
+        <uipath:binding id="bhHwx7qnc" name="folderPath" type="string" default="Shared/Growth Advisor Agent" resource="process" resourceKey="Shared/Growth Advisor Agent.Agent" propertyAttribute="folderPath" />
+        <uipath:binding id="bF3tre3wW" name="name" type="string" default="Agent" resource="process" resourceKey="Shared/Growth Advisor Agent.Agent" propertyAttribute="name" />
+        <uipath:binding id="blW0h1qzH" name="folderPath" type="string" resource="process" resourceSubType="Agent" resourceKey="Agent_5" propertyAttribute="folderPath" />
+        <uipath:binding id="beIWx7WC7" name="name" type="string" default="Agent_5" resource="process" resourceSubType="Agent" resourceKey="Agent_5" propertyAttribute="name" />
+        <uipath:binding id="bQ4gVXSQ6" name="folderPath" type="string" resource="process" resourceSubType="Agent" resourceKey="Agent_6" propertyAttribute="folderPath" />
+        <uipath:binding id="bWmSkxNmM" name="name" type="string" default="Agent_6" resource="process" resourceSubType="Agent" resourceKey="Agent_6" propertyAttribute="name" />
+        <uipath:binding id="bovr7qymQ" name="folderPath" type="string" resource="process" resourceSubType="Agent" resourceKey="Agent_7" propertyAttribute="folderPath" />
+        <uipath:binding id="bDCUsnIaR" name="name" type="string" default="Agent_7" resource="process" resourceSubType="Agent" resourceKey="Agent_7" propertyAttribute="name" />
+      </uipath:bindings>
+      <uipath:migrationVersion version="15" />
+      <uipath:intsvcActivityConfig version="v2" />
+    </bpmn:extensionElements>
+    <bpmn:startEvent id="Event_start" name="Start event">
+      <bpmn:extensionElements>
+        <uipath:entryPointId value="cfab43dd-3a72-4c9e-9223-8c107b1f2cf6" />
+      </bpmn:extensionElements>
+      <bpmn:outgoing>edge_Event_start-Activity_TYB46Q</bpmn:outgoing>
+    </bpmn:startEvent>
+    <bpmn:serviceTask id="Activity_TYB46Q" name="Market Research Agent">
+      <bpmn:extensionElements>
+        <uipath:activity version="v1">
+          <uipath:type value="Orchestrator.StartAgentJob" version="v2" />
+          <uipath:context>
+            <uipath:input name="name" type="string" value="=bindings.b3n0BrLkz" />
+            <uipath:input name="folderPath" type="string" value="=bindings.blgvjEWNV" />
+            <uipath:input name="_label" type="string" value="Agent" />
+            <uipath:inputSchema type="jsonSchema"><![CDATA[{"$schema":"http://json-schema.org/draft-07/schema#","type":"object","properties":{"BusinessName":{"type":"string"},"Industry":{"type":"string"},"Location":{"type":"string"},"BusinessGoal":{"type":"string"}},"required":["BusinessName","Industry","Location","BusinessGoal"]}]]></uipath:inputSchema>
+          </uipath:context>
+          <uipath:input name="JobArguments" type="json" target="bodyField"><![CDATA[{"BusinessName":"=vars.businessName","Industry":"=vars.industry","Location":"=vars.location","BusinessGoal":"=vars.businessGoal"}]]></uipath:input>
+          <uipath:output name="Error" type="jsonSchema" source="=Error" var="error" />
+          <uipath:output name="marketResearchJson" type="string" source="=marketResearchJson" var="marketResearchJson" />
+          <uipath:output name="BusinessName" type="string" source="ABC Bakery" var="businessName" custom="true" />
+          <uipath:output name="Industry" type="string" source="Bakery" var="industry" custom="true" />
+          <uipath:output name="Location" type="string" source="Chennai, Tamil Nadu" var="location" custom="true" />
+          <uipath:output name="BusinessGoal" type="string" source="Increase online sales and attract more local customers" var="businessGoal" custom="true" />
+        </uipath:activity>
+      </bpmn:extensionElements>
+      <bpmn:incoming>edge_Event_start-Activity_TYB46Q</bpmn:incoming>
+      <bpmn:outgoing>edge_Activity_TYB46Q-Activity_32BUCU</bpmn:outgoing>
+    </bpmn:serviceTask>
+    <bpmn:serviceTask id="Activity_32BUCU" name="Competitor Analysis Agent">
+      <bpmn:extensionElements>
+        <uipath:activity version="v1">
+          <uipath:type value="Orchestrator.StartAgentJob" version="v2" />
+          <uipath:context>
+            <uipath:input name="name" type="string" value="=bindings.bBj3VaT4w" />
+            <uipath:input name="folderPath" type="string" value="=bindings.bz6xcCtcp" />
+            <uipath:input name="_label" type="string" value="Agent_1" />
+            <uipath:inputSchema type="jsonSchema"><![CDATA[{"$schema":"http://json-schema.org/draft-07/schema#","type":"object","properties":{"BusinessName":{"type":"string"},"Industry":{"type":"string"},"Location":{"type":"string"},"BusinessGoal":{"type":"string"},"marketResearchJson":{"type":"string"}},"required":["BusinessName","Industry","Location","BusinessGoal","marketResearchJson"]}]]></uipath:inputSchema>
+          </uipath:context>
+          <uipath:input name="JobArguments" type="json" target="bodyField"><![CDATA[{"BusinessName":"=vars.businessName","Industry":"=vars.industry","Location":"=vars.location","BusinessGoal":"=vars.businessGoal","marketResearchJson":"=vars.marketResearchJson"}]]></uipath:input>
+          <uipath:output name="Error" type="jsonSchema" source="=Error" var="error2" />
+          <uipath:output name="competitorAnalysisJson" type="string" source="=competitorAnalysisJson" var="competitorAnalysisJson" />
+        </uipath:activity>
+      </bpmn:extensionElements>
+      <bpmn:incoming>edge_Activity_TYB46Q-Activity_32BUCU</bpmn:incoming>
+      <bpmn:outgoing>edge_Activity_32BUCU-Activity_yKywIL</bpmn:outgoing>
+    </bpmn:serviceTask>
+    <bpmn:serviceTask id="Activity_yKywIL" name="Lead Qualification Agent">
+      <bpmn:extensionElements>
+        <uipath:activity version="v1">
+          <uipath:type value="Orchestrator.StartAgentJob" version="v2" />
+          <uipath:context>
+            <uipath:input name="name" type="string" value="=bindings.bDCUsnIaR" />
+            <uipath:input name="folderPath" type="string" value="=bindings.bovr7qymQ" />
+            <uipath:input name="_label" type="string" value="Agent_7" />
+            <uipath:inputSchema type="jsonSchema"><![CDATA[{"$schema":"http://json-schema.org/draft-07/schema#","type":"object","properties":{"BusinessName":{"type":"string","title":"BusinessName"},"Industry":{"type":"string","title":"Industry"},"Location":{"type":"string","title":"Location"},"BusinessGoal":{"type":"string","title":"BusinessGoal"},"marketResearchJson":{"type":"string","title":"marketResearchJson"},"competitorAnalysisJson":{"type":"string","title":"competitorAnalysisJson"}},"required":["BusinessName","Industry","Location","BusinessGoal","marketResearchJson","competitorAnalysisJson"]}]]></uipath:inputSchema>
+          </uipath:context>
+          <uipath:input name="JobArguments" type="json" target="bodyField"><![CDATA[{"BusinessName":"=vars.businessName","Industry":"=vars.industry","Location":"=vars.location","BusinessGoal":"=vars.businessGoal","marketResearchJson":"=vars.marketResearchJson","competitorAnalysisJson":"=vars.competitorAnalysisJson"}]]></uipath:input>
+          <uipath:output name="Error" type="jsonSchema" source="=Error" var="error3" />
+          <uipath:output name="leadQualificationJson" type="string" source="=leadQualificationJson" var="leadQualificationJson" />
+        </uipath:activity>
+      </bpmn:extensionElements>
+      <bpmn:incoming>edge_Activity_32BUCU-Activity_yKywIL</bpmn:incoming>
+      <bpmn:outgoing>edge_Activity_yKywIL-Activity_nuEv8h</bpmn:outgoing>
+    </bpmn:serviceTask>
+    <bpmn:serviceTask id="Activity_nuEv8h" name="Sales Stratergy Agent">
+      <bpmn:extensionElements>
+        <uipath:activity version="v1">
+          <uipath:type value="Orchestrator.StartAgentJob" version="v2" />
+          <uipath:context>
+            <uipath:input name="name" type="string" value="=bindings.bwILkgkMZ" />
+            <uipath:input name="folderPath" type="string" value="=bindings.bmDksZbeN" />
+            <uipath:input name="_label" type="string" value="Agent_3" />
+            <uipath:inputSchema type="jsonSchema"><![CDATA[{"$schema":"http://json-schema.org/draft-07/schema#","type":"object","properties":{"BusinessName":{"type":"string"},"Industry":{"type":"string"},"Location":{"type":"string"},"BusinessGoal":{"type":"string"},"marketResearchJson":{"type":"string"},"competitorAnalysisJson":{"type":"string"},"leadQualificationJson":{"type":"string"}},"required":["BusinessName","Industry","Location","BusinessGoal","marketResearchJson","competitorAnalysisJson","leadQualificationJson"]}]]></uipath:inputSchema>
+          </uipath:context>
+          <uipath:input name="JobArguments" type="json" target="bodyField"><![CDATA[{"BusinessName":"=vars.businessName","Industry":"=vars.industry","Location":"=vars.location","BusinessGoal":"=vars.businessGoal","marketResearchJson":"=vars.marketResearchJson","competitorAnalysisJson":"=vars.competitorAnalysisJson","leadQualificationJson":"=vars.leadQualificationJson"}]]></uipath:input>
+          <uipath:output name="Error" type="jsonSchema" source="=Error" var="error4" />
+          <uipath:output name="salesStrategyJson" type="string" source="=salesStrategyJson" var="salesStrategyJson" />
+        </uipath:activity>
+      </bpmn:extensionElements>
+      <bpmn:incoming>edge_Activity_yKywIL-Activity_nuEv8h</bpmn:incoming>
+      <bpmn:outgoing>edge_Activity_nuEv8h-Activity_4JO4xQ</bpmn:outgoing>
+    </bpmn:serviceTask>
+    <bpmn:serviceTask id="Activity_4JO4xQ" name="Growth Advisor Agent">
+      <bpmn:extensionElements>
+        <uipath:activity version="v1">
+          <uipath:type value="Orchestrator.StartAgentJob" version="v2" />
+          <uipath:context>
+            <uipath:input name="name" type="string" value="=bindings.bWmSkxNmM" />
+            <uipath:input name="folderPath" type="string" value="=bindings.bQ4gVXSQ6" />
+            <uipath:input name="_label" type="string" value="Agent_6" />
+            <uipath:inputSchema type="jsonSchema"><![CDATA[{"$schema":"http://json-schema.org/draft-07/schema#","type":"object","properties":{"BusinessName":{"type":"string"},"Industry":{"type":"string"},"Location":{"type":"string"},"BusinessGoal":{"type":"string"},"marketResearchJson":{"type":"string"},"competitorAnalysisJson":{"type":"string"},"leadQualificationJson":{"type":"string"},"salesStrategyJson":{"type":"string"}},"required":["BusinessName","Industry","Location","BusinessGoal","marketResearchJson","competitorAnalysisJson","leadQualificationJson","salesStrategyJson"]}]]></uipath:inputSchema>
+          </uipath:context>
+          <uipath:input name="JobArguments" type="json" target="bodyField"><![CDATA[{"BusinessName":"=vars.businessName","Industry":"=vars.industry","Location":"=vars.location","BusinessGoal":"=vars.businessGoal","marketResearchJson":"=vars.marketResearchJson","competitorAnalysisJson":"=vars.competitorAnalysisJson","leadQualificationJson":"=vars.leadQualificationJson","salesStrategyJson":"=vars.salesStrategyJson"}]]></uipath:input>
+          <uipath:output name="Error" type="jsonSchema" source="=Error" var="error5" />
+          <uipath:output name="content" type="string" source="=content" var="content" />
+        </uipath:activity>
+      </bpmn:extensionElements>
+      <bpmn:incoming>edge_Activity_nuEv8h-Activity_4JO4xQ</bpmn:incoming>
+      <bpmn:outgoing>edge_Activity_4JO4xQ-Event_N4Rz2H</bpmn:outgoing>
+    </bpmn:serviceTask>
+    <bpmn:endEvent id="Event_N4Rz2H">
+      <bpmn:incoming>edge_Activity_4JO4xQ-Event_N4Rz2H</bpmn:incoming>
+    </bpmn:endEvent>
+    <bpmn:sequenceFlow id="edge_Event_start-Activity_TYB46Q" sourceRef="Event_start" targetRef="Activity_TYB46Q" />
+    <bpmn:sequenceFlow id="edge_Activity_TYB46Q-Activity_32BUCU" sourceRef="Activity_TYB46Q" targetRef="Activity_32BUCU" />
+    <bpmn:sequenceFlow id="edge_Activity_32BUCU-Activity_yKywIL" sourceRef="Activity_32BUCU" targetRef="Activity_yKywIL" />
+    <bpmn:sequenceFlow id="edge_Activity_yKywIL-Activity_nuEv8h" sourceRef="Activity_yKywIL" targetRef="Activity_nuEv8h" />
+    <bpmn:sequenceFlow id="edge_Activity_nuEv8h-Activity_4JO4xQ" sourceRef="Activity_nuEv8h" targetRef="Activity_4JO4xQ" />
+    <bpmn:sequenceFlow id="edge_Activity_4JO4xQ-Event_N4Rz2H" sourceRef="Activity_4JO4xQ" targetRef="Event_N4Rz2H" />
+  </bpmn:process>
+  <bpmndi:BPMNDiagram id="BPMNDiagram_1">
+    <bpmndi:BPMNPlane id="BPMNPlane_1" bpmnElement="Process_1">
+      <bpmndi:BPMNShape id="S_Event_start" bpmnElement="Event_start">
+        <dc:Bounds x="260" y="200" width="36" height="36" />
+        <bpmndi:BPMNLabel>
+          <dc:Bounds x="260" y="241" width="36" height="14" />
+        </bpmndi:BPMNLabel>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="S_Activity_TYB46Q" bpmnElement="Activity_TYB46Q">
+        <dc:Bounds x="344" y="178" width="100" height="80" />
+        <bpmndi:BPMNLabel>
+          <dc:Bounds x="344" y="263" width="100" height="14" />
+        </bpmndi:BPMNLabel>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="S_Activity_32BUCU" bpmnElement="Activity_32BUCU">
+        <dc:Bounds x="492" y="178" width="100" height="80" />
+        <bpmndi:BPMNLabel>
+          <dc:Bounds x="492" y="263" width="100" height="14" />
+        </bpmndi:BPMNLabel>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="S_Activity_yKywIL" bpmnElement="Activity_yKywIL">
+        <dc:Bounds x="640" y="178" width="100" height="80" />
+        <bpmndi:BPMNLabel>
+          <dc:Bounds x="640" y="263" width="100" height="14" />
+        </bpmndi:BPMNLabel>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="S_Activity_nuEv8h" bpmnElement="Activity_nuEv8h">
+        <dc:Bounds x="788" y="178" width="100" height="80" />
+        <bpmndi:BPMNLabel>
+          <dc:Bounds x="788" y="263" width="100" height="14" />
+        </bpmndi:BPMNLabel>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="S_Activity_4JO4xQ" bpmnElement="Activity_4JO4xQ">
+        <dc:Bounds x="936" y="178" width="100" height="80" />
+        <bpmndi:BPMNLabel>
+          <dc:Bounds x="936" y="263" width="100" height="14" />
+        </bpmndi:BPMNLabel>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="S_Event_N4Rz2H" bpmnElement="Event_N4Rz2H">
+        <dc:Bounds x="1084" y="200" width="36" height="36" />
+        <bpmndi:BPMNLabel>
+          <dc:Bounds x="1084" y="241" width="36" height="14" />
+        </bpmndi:BPMNLabel>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNEdge id="BPMNEdge_edge_Event_start-Activity_TYB46Q" bpmnElement="edge_Event_start-Activity_TYB46Q">
+        <di:waypoint x="296" y="218" />
+        <di:waypoint x="344" y="218" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="BPMNEdge_edge_Activity_TYB46Q-Activity_32BUCU" bpmnElement="edge_Activity_TYB46Q-Activity_32BUCU">
+        <di:waypoint x="444" y="218" />
+        <di:waypoint x="492" y="218" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="BPMNEdge_edge_Activity_32BUCU-Activity_yKywIL" bpmnElement="edge_Activity_32BUCU-Activity_yKywIL">
+        <di:waypoint x="592" y="218" />
+        <di:waypoint x="640" y="218" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="BPMNEdge_edge_Activity_yKywIL-Activity_nuEv8h" bpmnElement="edge_Activity_yKywIL-Activity_nuEv8h">
+        <di:waypoint x="740" y="218" />
+        <di:waypoint x="788" y="218" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="BPMNEdge_edge_Activity_nuEv8h-Activity_4JO4xQ" bpmnElement="edge_Activity_nuEv8h-Activity_4JO4xQ">
+        <di:waypoint x="888" y="218" />
+        <di:waypoint x="936" y="218" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="BPMNEdge_edge_Activity_4JO4xQ-Event_N4Rz2H" bpmnElement="edge_Activity_4JO4xQ-Event_N4Rz2H">
+        <di:waypoint x="1036" y="218" />
+        <di:waypoint x="1084" y="218" />
+      </bpmndi:BPMNEdge>
+    </bpmndi:BPMNPlane>
+  </bpmndi:BPMNDiagram>
+</bpmn:definitions>

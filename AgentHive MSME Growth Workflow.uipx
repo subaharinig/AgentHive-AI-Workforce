@@ -1,0 +1,13 @@
+{
+  "DocVersion": "1.0.0",
+  "StudioMinVersion": "2025.04.0",
+  "SolutionId": "68d53878-fcf9-4d9d-92bd-08ded5dfdb95",
+  "Projects": [
+    {
+      "Type": "ProcessOrchestration",
+      "ProjectRelativePath": "Maestro BPMN/project.uiproj",
+      "Id": "0a931b0b-643c-4710-a9e4-8f07dee518fb"
+    }
+  ],
+  "AutomationHubIdeaUrl": null
+}

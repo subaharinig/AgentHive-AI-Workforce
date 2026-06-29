@@ -1,0 +1,61 @@
+{
+  "docVersion": "1.0.0",
+  "resource": {
+    "name": "Agent_7",
+    "kind": "process",
+    "type": "agent",
+    "apiVersion": "orchestrator.uipath.com/v1",
+    "isOverridable": true,
+    "dependencies": [
+      {
+        "name": "Lead.Qualification.Agent.agent.Agent",
+        "kind": "Package"
+      }
+    ],
+    "runtimeDependencies": [],
+    "files": [],
+    "folders": [
+      {
+        "fullyQualifiedName": "solution_folder"
+      }
+    ],
+    "spec": {
+      "type": "Agent",
+      "agentMemory": false,
+      "targetRuntime": "pythonAgent",
+      "environmentVariables": "",
+      "referencedAssets": null,
+      "isConversational": false,
+      "name": "Agent_7",
+      "description": null,
+      "package": {
+        "name": "Lead.Qualification.Agent.agent.Agent",
+        "key": "Lead.Qualification.Agent.agent.Agent:1.0.1"
+      },
+      "packageName": "Lead.Qualification.Agent.agent.Agent",
+      "packageVersion": "1.0.1",
+      "entryPointUniqueId": "6bb56ea5-0615-4ec5-86b7-76ea9d826f86",
+      "entryPointName": "content/agent.json",
+      "inputArguments": null,
+      "inputArgumentsSchema": null,
+      "outputArgumentsSchema": null,
+      "inputArgumentsSchemaV2": "{\n  \u0022type\u0022: \u0022object\u0022,\n  \u0022required\u0022: [\n    \u0022competitorAnalysisJson\u0022,\n    \u0022marketResearchJson\u0022,\n    \u0022BusinessGoal\u0022,\n    \u0022Location\u0022,\n    \u0022Industry\u0022,\n    \u0022BusinessName\u0022\n  ],\n  \u0022properties\u0022: {\n    \u0022BusinessName\u0022: {\n      \u0022type\u0022: \u0022string\u0022\n    },\n    \u0022Industry\u0022: {\n      \u0022type\u0022: \u0022string\u0022\n    },\n    \u0022Location\u0022: {\n      \u0022type\u0022: \u0022string\u0022\n    },\n    \u0022BusinessGoal\u0022: {\n      \u0022type\u0022: \u0022string\u0022\n    },\n    \u0022marketResearchJson\u0022: {\n      \u0022type\u0022: \u0022string\u0022\n    },\n    \u0022competitorAnalysisJson\u0022: {\n      \u0022type\u0022: \u0022string\u0022\n    }\n  }\n}",
+      "outputArgumentsSchemaV2": "{\n  \u0022type\u0022: \u0022object\u0022,\n  \u0022required\u0022: [\n    \u0022leadQualificationJson\u0022\n  ],\n  \u0022properties\u0022: {\n    \u0022leadQualificationJson\u0022: {\n      \u0022type\u0022: \u0022string\u0022,\n      \u0022description\u0022: \u0022Output content\u0022\n    }\n  }\n}",
+      "hiddenForAttendedUser": false,
+      "alwaysRunning": false,
+      "autoStartProcess": false,
+      "targetFrameworkValue": "Portable",
+      "retentionAction": "Delete",
+      "retentionPeriod": 30,
+      "retentionBucketRef": null,
+      "staleRetentionAction": "Delete",
+      "staleRetentionPeriod": 180,
+      "staleRetentionBucketRef": null,
+      "entryPoints": "[{\u0022UniqueId\u0022:\u00226bb56ea5-0615-4ec5-86b7-76ea9d826f86\u0022,\u0022Path\u0022:\u0022content/agent.json\u0022,\u0022DisplayName\u0022:null,\u0022InputArguments\u0022:\u0022{\\n  \\\u0022type\\\u0022: \\\u0022object\\\u0022,\\n  \\\u0022required\\\u0022: [\\n    \\\u0022competitorAnalysisJson\\\u0022,\\n    \\\u0022marketResearchJson\\\u0022,\\n    \\\u0022BusinessGoal\\\u0022,\\n    \\\u0022Location\\\u0022,\\n    \\\u0022Industry\\\u0022,\\n    \\\u0022BusinessName\\\u0022\\n  ],\\n  \\\u0022properties\\\u0022: {\\n    \\\u0022BusinessName\\\u0022: {\\n      \\\u0022type\\\u0022: \\\u0022string\\\u0022\\n    },\\n    \\\u0022Industry\\\u0022: {\\n      \\\u0022type\\\u0022: \\\u0022string\\\u0022\\n    },\\n    \\\u0022Location\\\u0022: {\\n      \\\u0022type\\\u0022: \\\u0022string\\\u0022\\n    },\\n    \\\u0022BusinessGoal\\\u0022: {\\n      \\\u0022type\\\u0022: \\\u0022string\\\u0022\\n    },\\n    \\\u0022marketResearchJson\\\u0022: {\\n      \\\u0022type\\\u0022: \\\u0022string\\\u0022\\n    },\\n    \\\u0022competitorAnalysisJson\\\u0022: {\\n      \\\u0022type\\\u0022: \\\u0022string\\\u0022\\n    }\\n  }\\n}\u0022,\u0022OutputArguments\u0022:\u0022{\\n  \\\u0022type\\\u0022: \\\u0022object\\\u0022,\\n  \\\u0022required\\\u0022: [\\n    \\\u0022leadQualificationJson\\\u0022\\n  ],\\n  \\\u0022properties\\\u0022: {\\n    \\\u0022leadQualificationJson\\\u0022: {\\n      \\\u0022type\\\u0022: \\\u0022string\\\u0022,\\n      \\\u0022description\\\u0022: \\\u0022Output content\\\u0022\\n    }\\n  }\\n}\u0022,\u0022Type\u0022:4,\u0022TargetRuntime\u0022:null,\u0022ContentRoot\u0022:null,\u0022DataVariation\u0022:null,\u0022Id\u0022:14169110}]",
+      "connections": null,
+      "tags": []
+    },
+    "locks": [],
+    "key": "cf1c7cd6-fff2-4c08-b630-a607842ceb65"
+  }
+}

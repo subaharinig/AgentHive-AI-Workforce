@@ -1,0 +1,61 @@
+{
+  "docVersion": "1.0.0",
+  "resource": {
+    "name": "Agent_6",
+    "kind": "process",
+    "type": "agent",
+    "apiVersion": "orchestrator.uipath.com/v1",
+    "isOverridable": true,
+    "dependencies": [
+      {
+        "name": "Growth.Advisor.Agent.agent.Agent",
+        "kind": "Package"
+      }
+    ],
+    "runtimeDependencies": [],
+    "files": [],
+    "folders": [
+      {
+        "fullyQualifiedName": "solution_folder"
+      }
+    ],
+    "spec": {
+      "type": "Agent",
+      "agentMemory": false,
+      "targetRuntime": "pythonAgent",
+      "environmentVariables": "",
+      "referencedAssets": null,
+      "isConversational": false,
+      "name": "Agent_6",
+      "description": null,
+      "package": {
+        "name": "Growth.Advisor.Agent.agent.Agent",
+        "key": "Growth.Advisor.Agent.agent.Agent:1.0.0"
+      },
+      "packageName": "Growth.Advisor.Agent.agent.Agent",
+      "packageVersion": "1.0.0",
+      "entryPointUniqueId": "213786ea-3b90-438d-bfaa-104ab72fc108",
+      "entryPointName": "content/agent.json",
+      "inputArguments": null,
+      "inputArgumentsSchema": null,
+      "outputArgumentsSchema": null,
+      "inputArgumentsSchemaV2": "{\n  \u0022type\u0022: \u0022object\u0022,\n  \u0022required\u0022: [\n    \u0022salesStrategyJson\u0022,\n    \u0022leadQualificationJson\u0022,\n    \u0022competitorAnalysisJson\u0022,\n    \u0022marketResearchJson\u0022,\n    \u0022BusinessGoal\u0022,\n    \u0022Location\u0022,\n    \u0022BusinessName\u0022,\n    \u0022Industry\u0022\n  ],\n  \u0022properties\u0022: {\n    \u0022BusinessName\u0022: {\n      \u0022type\u0022: \u0022string\u0022\n    },\n    \u0022Industry\u0022: {\n      \u0022type\u0022: \u0022string\u0022\n    },\n    \u0022Location\u0022: {\n      \u0022type\u0022: \u0022string\u0022\n    },\n    \u0022BusinessGoal\u0022: {\n      \u0022type\u0022: \u0022string\u0022\n    },\n    \u0022marketResearchJson\u0022: {\n      \u0022type\u0022: \u0022string\u0022\n    },\n    \u0022competitorAnalysisJson\u0022: {\n      \u0022type\u0022: \u0022string\u0022\n    },\n    \u0022leadQualificationJson\u0022: {\n      \u0022type\u0022: \u0022string\u0022\n    },\n    \u0022salesStrategyJson\u0022: {\n      \u0022type\u0022: \u0022string\u0022\n    }\n  }\n}",
+      "outputArgumentsSchemaV2": "{\n  \u0022type\u0022: \u0022object\u0022,\n  \u0022properties\u0022: {\n    \u0022content\u0022: {\n      \u0022type\u0022: \u0022string\u0022,\n      \u0022description\u0022: \u0022Output content\u0022\n    }\n  }\n}",
+      "hiddenForAttendedUser": false,
+      "alwaysRunning": false,
+      "autoStartProcess": false,
+      "targetFrameworkValue": "Portable",
+      "retentionAction": "Delete",
+      "retentionPeriod": 30,
+      "retentionBucketRef": null,
+      "staleRetentionAction": "Delete",
+      "staleRetentionPeriod": 180,
+      "staleRetentionBucketRef": null,
+      "entryPoints": "[{\u0022UniqueId\u0022:\u0022213786ea-3b90-438d-bfaa-104ab72fc108\u0022,\u0022Path\u0022:\u0022content/agent.json\u0022,\u0022DisplayName\u0022:null,\u0022InputArguments\u0022:\u0022{\\n  \\\u0022type\\\u0022: \\\u0022object\\\u0022,\\n  \\\u0022required\\\u0022: [\\n    \\\u0022salesStrategyJson\\\u0022,\\n    \\\u0022leadQualificationJson\\\u0022,\\n    \\\u0022competitorAnalysisJson\\\u0022,\\n    \\\u0022marketResearchJson\\\u0022,\\n    \\\u0022BusinessGoal\\\u0022,\\n    \\\u0022Location\\\u0022,\\n    \\\u0022BusinessName\\\u0022,\\n    \\\u0022Industry\\\u0022\\n  ],\\n  \\\u0022properties\\\u0022: {\\n    \\\u0022BusinessName\\\u0022: {\\n      \\\u0022type\\\u0022: \\\u0022string\\\u0022\\n    },\\n    \\\u0022Industry\\\u0022: {\\n      \\\u0022type\\\u0022: \\\u0022string\\\u0022\\n    },\\n    \\\u0022Location\\\u0022: {\\n      \\\u0022type\\\u0022: \\\u0022string\\\u0022\\n    },\\n    \\\u0022BusinessGoal\\\u0022: {\\n      \\\u0022type\\\u0022: \\\u0022string\\\u0022\\n    },\\n    \\\u0022marketResearchJson\\\u0022: {\\n      \\\u0022type\\\u0022: \\\u0022string\\\u0022\\n    },\\n    \\\u0022competitorAnalysisJson\\\u0022: {\\n      \\\u0022type\\\u0022: \\\u0022string\\\u0022\\n    },\\n    \\\u0022leadQualificationJson\\\u0022: {\\n      \\\u0022type\\\u0022: \\\u0022string\\\u0022\\n    },\\n    \\\u0022salesStrategyJson\\\u0022: {\\n      \\\u0022type\\\u0022: \\\u0022string\\\u0022\\n    }\\n  }\\n}\u0022,\u0022OutputArguments\u0022:\u0022{\\n  \\\u0022type\\\u0022: \\\u0022object\\\u0022,\\n  \\\u0022properties\\\u0022: {\\n    \\\u0022content\\\u0022: {\\n      \\\u0022type\\\u0022: \\\u0022string\\\u0022,\\n      \\\u0022description\\\u0022: \\\u0022Output content\\\u0022\\n    }\\n  }\\n}\u0022,\u0022Type\u0022:4,\u0022TargetRuntime\u0022:null,\u0022ContentRoot\u0022:null,\u0022DataVariation\u0022:null,\u0022Id\u0022:14167866}]",
+      "connections": null,
+      "tags": []
+    },
+    "locks": [],
+    "key": "88468463-1893-4b5c-8da8-d7a3dc9cfad2"
+  }
+}
